@@ -40,7 +40,6 @@ main.js          Electron main process: window creation, sandboxed renderer, IPC
 preload.js       Narrow, immutable IPC surface exposed to the renderer
 renderer/        Prebuilt UI bundle (HTML/CSS/JS) - no runtime npm dependencies
 spec/            Engine and keypad specifications: keymap, workflows, compatibility gates
-docs/            Verification notes and build/QA documentation
 ```
 
 The renderer is sandboxed (`contextIsolation`, `nodeIntegration` off); all persistence goes
@@ -62,9 +61,9 @@ npm run dist       # electron-builder -> release/
 
 ## Verification
 
-The deliverable was validated end-to-end: a packaged smoke test boots the executable and
-checks `9 ENTER 4 - ` → `5.00`, plus scripted UI checks for the keypad layout and state
-persistence across a real restart. Notes live in `docs/`.
+The app was validated end-to-end: a packaged smoke test boots the executable and checks
+`9 ENTER 4 -` → `5.00`, plus checks for keypad layout and state persistence across a real
+restart. The keymap, worksheet and programming rules are documented in `spec/`.
 
 ## Stack
 
