@@ -1,0 +1,54 @@
+{
+  "name": "hp12c-platinum-desktop",
+  "productName": "HP 12C Platinum",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent HP 12C Platinum-compatible financial calculator (desktop edition)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "postinstall": "electron-builder install-app-deps || exit 0"
+  },
+  "devDependencies": {
+    "electron": "33.2.0",
+    "electron-builder": "25.1.8",
+    "esbuild": "0.24.0",
+    "typescript": "5.5.4"
+  },
+  "build": {
+    "appId": "com.financecalcstation.hp12cplatinum",
+    "productName": "HP 12C Platinum",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**",
+      "!scripts",
+      "!spec",
+      "!acceptance",
+      "!docs",
+      "!release",
+      "!node_modules/.cache"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "HP12CPlatinum.exe",
+      "icon": "assets/hp12c.ico"
+    },
+    "portable": {
+      "artifactName": "HP12CPlatinum.exe"
+    },
+    "asar": true,
+    "compression": "maximum"
+  }
+}

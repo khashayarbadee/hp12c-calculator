@@ -1,0 +1,1091 @@
+{
+  "kind": "planning-data-not-runtime-code",
+  "target": "HP 12C Platinum later model, Edition 5 2007",
+  "legend": "Positions are one-based. Program codes stay physical in both UI layouts. Null action is unassigned, not a stub.",
+  "wide": {
+    "columns": 10,
+    "rows": 4,
+    "minimumWidthCssPx": 720,
+    "shortLandscapeOverride": {
+      "minimumWidthCssPx": 600,
+      "heightLessThanCssPx": 560
+    }
+  },
+  "compact": {
+    "columns": 5,
+    "rows": 8
+  },
+  "keys": [
+    {
+      "id": "n",
+      "primaryLabel": "n",
+      "physical": {
+        "row": 1,
+        "column": 1,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 1,
+        "column": 1,
+        "rowSpan": 1
+      },
+      "programKeycode": 11,
+      "f": {
+        "label": "AMORT",
+        "action": "AMORT",
+        "printed": true
+      },
+      "g": {
+        "label": "12×",
+        "action": "MULTIPLY_12_STORE_N",
+        "printed": true
+      }
+    },
+    {
+      "id": "i",
+      "primaryLabel": "i",
+      "physical": {
+        "row": 1,
+        "column": 2,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 1,
+        "column": 2,
+        "rowSpan": 1
+      },
+      "programKeycode": 12,
+      "f": {
+        "label": "INT",
+        "action": "SIMPLE_INTEREST",
+        "printed": true
+      },
+      "g": {
+        "label": "12÷",
+        "action": "DIVIDE_12_STORE_I",
+        "printed": true
+      }
+    },
+    {
+      "id": "pv",
+      "primaryLabel": "PV",
+      "physical": {
+        "row": 1,
+        "column": 3,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 1,
+        "column": 3,
+        "rowSpan": 1
+      },
+      "programKeycode": 13,
+      "f": {
+        "label": "NPV",
+        "action": "NPV",
+        "printed": true
+      },
+      "g": {
+        "label": "CF₀",
+        "action": "STORE_CF0",
+        "printed": true
+      }
+    },
+    {
+      "id": "pmt",
+      "primaryLabel": "PMT",
+      "physical": {
+        "row": 1,
+        "column": 4,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 1,
+        "column": 4,
+        "rowSpan": 1
+      },
+      "programKeycode": 14,
+      "f": {
+        "label": "RND",
+        "action": "ROUND_DISPLAY_VALUE",
+        "printed": true
+      },
+      "g": {
+        "label": "CFⱼ",
+        "action": "APPEND_CFJ",
+        "printed": true
+      }
+    },
+    {
+      "id": "fv",
+      "primaryLabel": "FV",
+      "physical": {
+        "row": 1,
+        "column": 5,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 1,
+        "column": 5,
+        "rowSpan": 1
+      },
+      "programKeycode": 15,
+      "f": {
+        "label": "IRR",
+        "action": "IRR",
+        "printed": true
+      },
+      "g": {
+        "label": "Nⱼ",
+        "action": "STORE_NJ",
+        "printed": true
+      }
+    },
+    {
+      "id": "chs",
+      "primaryLabel": "CHS",
+      "physical": {
+        "row": 1,
+        "column": 6,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 2,
+        "column": 1,
+        "rowSpan": 1
+      },
+      "programKeycode": 16,
+      "f": {
+        "label": "RPN",
+        "action": "SET_RPN",
+        "printed": true
+      },
+      "g": {
+        "label": "DATE",
+        "action": "DATE_ADD",
+        "printed": true
+      }
+    },
+    {
+      "id": "digit7",
+      "primaryLabel": "7",
+      "physical": {
+        "row": 1,
+        "column": 7,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 5,
+        "column": 2,
+        "rowSpan": 1
+      },
+      "programKeycode": 7,
+      "f": {
+        "label": "",
+        "action": "SET_FIX_7",
+        "printed": false
+      },
+      "g": {
+        "label": "BEG",
+        "action": "SET_BEGIN",
+        "printed": true
+      }
+    },
+    {
+      "id": "digit8",
+      "primaryLabel": "8",
+      "physical": {
+        "row": 1,
+        "column": 8,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 5,
+        "column": 3,
+        "rowSpan": 1
+      },
+      "programKeycode": 8,
+      "f": {
+        "label": "",
+        "action": "SET_FIX_8",
+        "printed": false
+      },
+      "g": {
+        "label": "END",
+        "action": "SET_END",
+        "printed": true
+      }
+    },
+    {
+      "id": "digit9",
+      "primaryLabel": "9",
+      "physical": {
+        "row": 1,
+        "column": 9,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 5,
+        "column": 4,
+        "rowSpan": 1
+      },
+      "programKeycode": 9,
+      "f": {
+        "label": "",
+        "action": "SET_FIX_9",
+        "printed": false
+      },
+      "g": {
+        "label": "MEM",
+        "action": "SHOW_MEMORY",
+        "printed": true
+      }
+    },
+    {
+      "id": "divide",
+      "primaryLabel": "÷",
+      "physical": {
+        "row": 1,
+        "column": 10,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 5,
+        "column": 5,
+        "rowSpan": 1
+      },
+      "programKeycode": 10,
+      "f": {
+        "label": "",
+        "action": null,
+        "printed": false
+      },
+      "g": {
+        "label": "Undo",
+        "action": "UNDO_ELIGIBLE_CLEAR",
+        "printed": true
+      }
+    },
+    {
+      "id": "power",
+      "primaryLabel": "yˣ",
+      "physical": {
+        "row": 2,
+        "column": 1,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 2,
+        "column": 3,
+        "rowSpan": 1
+      },
+      "programKeycode": 21,
+      "f": {
+        "label": "PRICE",
+        "action": "BOND_PRICE",
+        "printed": true
+      },
+      "g": {
+        "label": "√x",
+        "action": "SQRT",
+        "printed": true
+      }
+    },
+    {
+      "id": "reciprocal",
+      "primaryLabel": "1/x",
+      "physical": {
+        "row": 2,
+        "column": 2,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 2,
+        "column": 4,
+        "rowSpan": 1
+      },
+      "programKeycode": 22,
+      "f": {
+        "label": "YTM",
+        "action": "BOND_YTM",
+        "printed": true
+      },
+      "g": {
+        "label": "eˣ",
+        "action": "EXP",
+        "printed": true
+      }
+    },
+    {
+      "id": "percentTotal",
+      "primaryLabel": "%T",
+      "physical": {
+        "row": 2,
+        "column": 3,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 2,
+        "column": 5,
+        "rowSpan": 1
+      },
+      "programKeycode": 23,
+      "f": {
+        "label": "SL",
+        "action": "DEPRECIATION_SL",
+        "printed": true
+      },
+      "g": {
+        "label": "LN",
+        "action": "LN",
+        "printed": true
+      }
+    },
+    {
+      "id": "percentChange",
+      "primaryLabel": "Δ%",
+      "physical": {
+        "row": 2,
+        "column": 4,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 3,
+        "column": 1,
+        "rowSpan": 1
+      },
+      "programKeycode": 24,
+      "f": {
+        "label": "SOYD",
+        "action": "DEPRECIATION_SOYD",
+        "printed": true
+      },
+      "g": {
+        "label": "FRAC",
+        "action": "FRACTIONAL_PART",
+        "printed": true
+      }
+    },
+    {
+      "id": "percent",
+      "primaryLabel": "%",
+      "physical": {
+        "row": 2,
+        "column": 5,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 3,
+        "column": 2,
+        "rowSpan": 1
+      },
+      "programKeycode": 25,
+      "f": {
+        "label": "DB",
+        "action": "DEPRECIATION_DB",
+        "printed": true
+      },
+      "g": {
+        "label": "INTG",
+        "action": "INTEGER_PART",
+        "printed": true
+      }
+    },
+    {
+      "id": "eex",
+      "primaryLabel": "EEX",
+      "physical": {
+        "row": 2,
+        "column": 6,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 2,
+        "column": 2,
+        "rowSpan": 1
+      },
+      "programKeycode": 26,
+      "f": {
+        "label": "ALG",
+        "action": "SET_ALG",
+        "printed": true
+      },
+      "g": {
+        "label": "ΔDYS",
+        "action": "DATE_DIFFERENCE",
+        "printed": true
+      }
+    },
+    {
+      "id": "digit4",
+      "primaryLabel": "4",
+      "physical": {
+        "row": 2,
+        "column": 7,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 6,
+        "column": 2,
+        "rowSpan": 1
+      },
+      "programKeycode": 4,
+      "f": {
+        "label": "",
+        "action": "SET_FIX_4",
+        "printed": false
+      },
+      "g": {
+        "label": "D.MY",
+        "action": "SET_DMY",
+        "printed": true
+      }
+    },
+    {
+      "id": "digit5",
+      "primaryLabel": "5",
+      "physical": {
+        "row": 2,
+        "column": 8,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 6,
+        "column": 3,
+        "rowSpan": 1
+      },
+      "programKeycode": 5,
+      "f": {
+        "label": "",
+        "action": "SET_FIX_5",
+        "printed": false
+      },
+      "g": {
+        "label": "M.DY",
+        "action": "SET_MDY",
+        "printed": true
+      }
+    },
+    {
+      "id": "digit6",
+      "primaryLabel": "6",
+      "physical": {
+        "row": 2,
+        "column": 9,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 6,
+        "column": 4,
+        "rowSpan": 1
+      },
+      "programKeycode": 6,
+      "f": {
+        "label": "",
+        "action": "SET_FIX_6",
+        "printed": false
+      },
+      "g": {
+        "label": "x̄w",
+        "action": "WEIGHTED_MEAN",
+        "printed": true
+      }
+    },
+    {
+      "id": "multiply",
+      "primaryLabel": "×",
+      "physical": {
+        "row": 2,
+        "column": 10,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 6,
+        "column": 5,
+        "rowSpan": 1
+      },
+      "programKeycode": 20,
+      "f": {
+        "label": "",
+        "action": null,
+        "printed": false
+      },
+      "g": {
+        "label": "x²",
+        "action": "SQUARE",
+        "printed": true
+      }
+    },
+    {
+      "id": "runStop",
+      "primaryLabel": "R/S",
+      "physical": {
+        "row": 3,
+        "column": 1,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 3,
+        "column": 3,
+        "rowSpan": 1
+      },
+      "programKeycode": 31,
+      "f": {
+        "label": "P/R",
+        "action": "TOGGLE_PROGRAM_EDIT",
+        "printed": true
+      },
+      "g": {
+        "label": "PSE",
+        "action": "PAUSE_PROGRAM",
+        "printed": true
+      }
+    },
+    {
+      "id": "singleStep",
+      "primaryLabel": "SST",
+      "physical": {
+        "row": 3,
+        "column": 2,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 3,
+        "column": 4,
+        "rowSpan": 1
+      },
+      "programKeycode": 32,
+      "f": {
+        "label": "CLEAR Σ",
+        "action": "CLEAR_STATISTICS",
+        "printed": true
+      },
+      "g": {
+        "label": "BST",
+        "action": "BACK_STEP",
+        "printed": true
+      }
+    },
+    {
+      "id": "rollDown",
+      "primaryLabel": "R↓",
+      "physical": {
+        "row": 3,
+        "column": 3,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 3,
+        "column": 5,
+        "rowSpan": 1
+      },
+      "programKeycode": 33,
+      "f": {
+        "label": "CLEAR PRGM",
+        "action": "CLEAR_PROGRAM_OR_POSITION",
+        "printed": true
+      },
+      "g": {
+        "label": "GTO",
+        "action": "GTO_PREFIX",
+        "printed": true
+      }
+    },
+    {
+      "id": "swapXY",
+      "primaryLabel": "x↔y",
+      "physical": {
+        "row": 3,
+        "column": 4,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 4,
+        "column": 1,
+        "rowSpan": 1
+      },
+      "programKeycode": 34,
+      "f": {
+        "label": "CLEAR FIN",
+        "action": "CLEAR_FINANCIAL",
+        "printed": true
+      },
+      "g": {
+        "label": "x≤y",
+        "action": "TEST_X_LE_Y",
+        "printed": true
+      }
+    },
+    {
+      "id": "clearX",
+      "primaryLabel": "CLx",
+      "physical": {
+        "row": 3,
+        "column": 5,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 4,
+        "column": 2,
+        "rowSpan": 1
+      },
+      "programKeycode": 35,
+      "f": {
+        "label": "CLEAR REG",
+        "action": "CLEAR_REGISTERS",
+        "printed": true
+      },
+      "g": {
+        "label": "x=0",
+        "action": "TEST_X_EQ_ZERO",
+        "printed": true
+      }
+    },
+    {
+      "id": "enterEquals",
+      "primaryLabel": "ENTER",
+      "physical": {
+        "row": 3,
+        "column": 6,
+        "rowSpan": 2
+      },
+      "compact": {
+        "row": 7,
+        "column": 1,
+        "rowSpan": 2
+      },
+      "programKeycode": 36,
+      "f": {
+        "label": "PREFIX",
+        "action": "CLEAR_PREFIX_SHOW_MANTISSA",
+        "printed": true
+      },
+      "g": {
+        "label": "=",
+        "action": null,
+        "printed": true,
+        "modeDesignationOnly": true,
+        "note": "Blue equals marks direct ENTER behavior in ALG, not a separate g-prefixed equals command."
+      }
+    },
+    {
+      "id": "digit1",
+      "primaryLabel": "1",
+      "physical": {
+        "row": 3,
+        "column": 7,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 7,
+        "column": 2,
+        "rowSpan": 1
+      },
+      "programKeycode": 1,
+      "f": {
+        "label": "",
+        "action": "SET_FIX_1",
+        "printed": false
+      },
+      "g": {
+        "label": "x̂,r",
+        "action": "ESTIMATE_X_CORRELATION",
+        "printed": true
+      }
+    },
+    {
+      "id": "digit2",
+      "primaryLabel": "2",
+      "physical": {
+        "row": 3,
+        "column": 8,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 7,
+        "column": 3,
+        "rowSpan": 1
+      },
+      "programKeycode": 2,
+      "f": {
+        "label": "",
+        "action": "SET_FIX_2",
+        "printed": false
+      },
+      "g": {
+        "label": "ŷ,r",
+        "action": "ESTIMATE_Y_CORRELATION",
+        "printed": true
+      }
+    },
+    {
+      "id": "digit3",
+      "primaryLabel": "3",
+      "physical": {
+        "row": 3,
+        "column": 9,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 7,
+        "column": 4,
+        "rowSpan": 1
+      },
+      "programKeycode": 3,
+      "f": {
+        "label": "",
+        "action": "SET_FIX_3",
+        "printed": false
+      },
+      "g": {
+        "label": "n!",
+        "action": "FACTORIAL",
+        "printed": true
+      }
+    },
+    {
+      "id": "subtract",
+      "primaryLabel": "−",
+      "physical": {
+        "row": 3,
+        "column": 10,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 7,
+        "column": 5,
+        "rowSpan": 1
+      },
+      "programKeycode": 30,
+      "f": {
+        "label": "",
+        "action": null,
+        "printed": false
+      },
+      "g": {
+        "label": "←",
+        "action": "NATIVE_BACKSPACE",
+        "printed": true
+      }
+    },
+    {
+      "id": "on",
+      "primaryLabel": "ON",
+      "physical": {
+        "row": 4,
+        "column": 1,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 4,
+        "column": 5,
+        "rowSpan": 1
+      },
+      "programKeycode": 41,
+      "f": {
+        "label": "OFF",
+        "action": "POWER_OFF",
+        "printed": true
+      },
+      "g": {
+        "label": "",
+        "action": null,
+        "printed": false
+      }
+    },
+    {
+      "id": "fShift",
+      "primaryLabel": "f",
+      "physical": {
+        "row": 4,
+        "column": 2,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 5,
+        "column": 1,
+        "rowSpan": 1
+      },
+      "programKeycode": 42,
+      "f": {
+        "label": "",
+        "action": null,
+        "printed": false
+      },
+      "g": {
+        "label": "",
+        "action": null,
+        "printed": false
+      }
+    },
+    {
+      "id": "gShift",
+      "primaryLabel": "g",
+      "physical": {
+        "row": 4,
+        "column": 3,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 6,
+        "column": 1,
+        "rowSpan": 1
+      },
+      "programKeycode": 43,
+      "f": {
+        "label": "",
+        "action": null,
+        "printed": false
+      },
+      "g": {
+        "label": "",
+        "action": null,
+        "printed": false
+      }
+    },
+    {
+      "id": "store",
+      "primaryLabel": "STO",
+      "physical": {
+        "row": 4,
+        "column": 4,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 4,
+        "column": 3,
+        "rowSpan": 1
+      },
+      "programKeycode": 44,
+      "f": {
+        "label": "",
+        "action": null,
+        "printed": false
+      },
+      "g": {
+        "label": "(",
+        "action": "OPEN_PAREN",
+        "printed": true
+      }
+    },
+    {
+      "id": "recall",
+      "primaryLabel": "RCL",
+      "physical": {
+        "row": 4,
+        "column": 5,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 4,
+        "column": 4,
+        "rowSpan": 1
+      },
+      "programKeycode": 45,
+      "f": {
+        "label": "",
+        "action": null,
+        "printed": false
+      },
+      "g": {
+        "label": ")",
+        "action": "CLOSE_PAREN",
+        "printed": true
+      }
+    },
+    {
+      "id": "digit0",
+      "primaryLabel": "0",
+      "physical": {
+        "row": 4,
+        "column": 7,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 8,
+        "column": 2,
+        "rowSpan": 1
+      },
+      "programKeycode": 0,
+      "f": {
+        "label": "",
+        "action": "SET_FIX_0",
+        "printed": false
+      },
+      "g": {
+        "label": "x̄",
+        "action": "MEANS",
+        "printed": true
+      }
+    },
+    {
+      "id": "decimal",
+      "primaryLabel": ".",
+      "physical": {
+        "row": 4,
+        "column": 8,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 8,
+        "column": 3,
+        "rowSpan": 1
+      },
+      "programKeycode": 48,
+      "f": {
+        "label": "",
+        "action": "SET_SCI",
+        "printed": false
+      },
+      "g": {
+        "label": "s",
+        "action": "SAMPLE_STDDEV",
+        "printed": true
+      }
+    },
+    {
+      "id": "sigmaPlus",
+      "primaryLabel": "Σ+",
+      "physical": {
+        "row": 4,
+        "column": 9,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 8,
+        "column": 4,
+        "rowSpan": 1
+      },
+      "programKeycode": 49,
+      "f": {
+        "label": "",
+        "action": null,
+        "printed": false
+      },
+      "g": {
+        "label": "Σ−",
+        "action": "SIGMA_MINUS",
+        "printed": true
+      }
+    },
+    {
+      "id": "add",
+      "primaryLabel": "+",
+      "physical": {
+        "row": 4,
+        "column": 10,
+        "rowSpan": 1
+      },
+      "compact": {
+        "row": 8,
+        "column": 5,
+        "rowSpan": 1
+      },
+      "programKeycode": 40,
+      "f": {
+        "label": "",
+        "action": null,
+        "printed": false
+      },
+      "g": {
+        "label": "LSTx",
+        "action": "RECALL_LAST_X",
+        "printed": true
+      }
+    }
+  ],
+  "multiKeySequences": [
+    {
+      "sequence": [
+        "store",
+        "eex"
+      ],
+      "action": "TOGGLE_ODD_PERIOD_COMPOUND"
+    },
+    {
+      "sequence": [
+        "recall",
+        "gShift",
+        "runStop"
+      ],
+      "action": "CONTINUE_IRR_FROM_X_GUESS"
+    },
+    {
+      "sequence": [
+        "recall",
+        "gShift",
+        "n"
+      ],
+      "action": "RECALL_N_DIVIDE_12"
+    },
+    {
+      "sequence": [
+        "recall",
+        "gShift",
+        "i"
+      ],
+      "action": "RECALL_I_MULTIPLY_12"
+    },
+    {
+      "sequence": [
+        "recall",
+        "gShift",
+        "pmt"
+      ],
+      "action": "RECALL_CFJ_DECREMENT_N"
+    },
+    {
+      "sequence": [
+        "recall",
+        "gShift",
+        "fv"
+      ],
+      "action": "RECALL_NJ"
+    },
+    {
+      "sequence": [
+        "gShift",
+        "rollDown",
+        "decimal",
+        "threeAddressDigits"
+      ],
+      "action": "POSITION_PROGRAM_EDITOR"
+    },
+    {
+      "sequence": [
+        "hold:fShift",
+        "add"
+      ],
+      "action": "INCREASE_CONTRAST",
+      "note": "Chord, not sequential f-plus"
+    },
+    {
+      "sequence": [
+        "hold:fShift",
+        "subtract"
+      ],
+      "action": "DECREASE_CONTRAST",
+      "note": "Chord, not sequential f-minus"
+    }
+  ],
+  "powerChords": [
+    {
+      "when": "off",
+      "hold": "subtract",
+      "press": "on",
+      "action": "CONTINUOUS_MEMORY_RESET"
+    },
+    {
+      "when": "off",
+      "hold": "decimal",
+      "press": "on",
+      "action": "TOGGLE_DIGIT_SEPARATORS"
+    }
+  ],
+  "notes": [
+    "Do not infer recordability from this key list; use manual function/programming indexes.",
+    "Cash-flow/repetition register selection uses prefix context and current n, not a worksheet.",
+    "RCL 12x and RCL 12-divide have inverse transform semantics; verify exact manual sequences.",
+    "In instruction rendering numbers/address operands have context-specific widths."
+  ]
+}

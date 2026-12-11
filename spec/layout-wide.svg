@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900">
+<defs><linearGradient id="silver" x2="0" y2="1"><stop stop-color="#D9DADB"/><stop offset="1" stop-color="#AEB1B4"/></linearGradient></defs>
+<rect width="1500" height="900" rx="22" fill="#1B1C1E"/>
+<text x="24" y="28" fill="#F3F2EE" font-family="Arial" font-size="15">HP 12C PLATINUM STYLE - PLANNING REFERENCE</text>
+<rect x="24" y="42" width="1452" height="194" rx="12" fill="url(#silver)"/>
+<text x="45" y="108" fill="#23272A" font-family="Arial" font-size="24">HP 12C</text><text x="45" y="140" fill="#23272A" font-family="Arial" font-size="24">Platinum</text>
+<rect x="230" y="74" width="1200" height="125" rx="8" fill="#B8C1B1" stroke="#565F5B" stroke-width="4"/>
+<text x="1410" y="147.75" text-anchor="end" fill="#182017" font-family="monospace" font-size="62">12,345.67</text>
+<text x="248" y="184" fill="#182017" font-family="Arial" font-size="17">RPN   f    BEGIN       D.MY       C</text>
+<text x="90.3" y="263.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">AMORT</text>
+<rect x="24.0" y="270.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="90.3" y="328.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">n</text>
+<text x="90.3" y="384.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">12×</text>
+<text x="236.89999999999998" y="263.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">INT</text>
+<rect x="170.6" y="270.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="236.89999999999998" y="328.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">i</text>
+<text x="236.89999999999998" y="384.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">12÷</text>
+<text x="383.5" y="263.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">NPV</text>
+<rect x="317.2" y="270.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="383.5" y="328.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">PV</text>
+<text x="383.5" y="384.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">CF0</text>
+<text x="530.0999999999999" y="263.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">RND</text>
+<rect x="463.79999999999995" y="270.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="530.0999999999999" y="328.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">PMT</text>
+<text x="530.0999999999999" y="384.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">CFj</text>
+<text x="676.6999999999999" y="263.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">IRR</text>
+<rect x="610.4" y="270.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="676.6999999999999" y="328.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">FV</text>
+<text x="676.6999999999999" y="384.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">Nj</text>
+<text x="823.3" y="263.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">RPN</text>
+<rect x="757.0" y="270.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="823.3" y="328.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">CHS</text>
+<text x="823.3" y="384.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">DATE</text>
+<text x="969.8999999999999" y="263.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="903.5999999999999" y="270.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="969.8999999999999" y="328.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">7</text>
+<text x="969.8999999999999" y="384.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">BEG</text>
+<text x="1116.5" y="263.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="1050.2" y="270.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="1116.5" y="328.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">8</text>
+<text x="1116.5" y="384.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">END</text>
+<text x="1263.1" y="263.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="1196.8" y="270.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="1263.1" y="328.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">9</text>
+<text x="1263.1" y="384.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">MEM</text>
+<text x="1409.6999999999998" y="263.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="1343.3999999999999" y="270.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="1409.6999999999998" y="328.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">÷</text>
+<text x="1409.6999999999998" y="384.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">Undo</text>
+<text x="90.3" y="419.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">PRICE</text>
+<rect x="24.0" y="426.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="90.3" y="485.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">yˣ</text>
+<text x="90.3" y="541.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">√x</text>
+<text x="236.89999999999998" y="419.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">YTM</text>
+<rect x="170.6" y="426.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="236.89999999999998" y="485.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">1/x</text>
+<text x="236.89999999999998" y="541.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">eˣ</text>
+<text x="383.5" y="419.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">SL</text>
+<rect x="317.2" y="426.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="383.5" y="485.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">%T</text>
+<text x="383.5" y="541.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">LN</text>
+<text x="530.0999999999999" y="419.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">SOYD</text>
+<rect x="463.79999999999995" y="426.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="530.0999999999999" y="485.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">Δ%</text>
+<text x="530.0999999999999" y="541.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">FRAC</text>
+<text x="676.6999999999999" y="419.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">DB</text>
+<rect x="610.4" y="426.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="676.6999999999999" y="485.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">%</text>
+<text x="676.6999999999999" y="541.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">INTG</text>
+<text x="823.3" y="419.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">ALG</text>
+<rect x="757.0" y="426.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="823.3" y="485.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">EEX</text>
+<text x="823.3" y="541.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">ΔDYS</text>
+<text x="969.8999999999999" y="419.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="903.5999999999999" y="426.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="969.8999999999999" y="485.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">4</text>
+<text x="969.8999999999999" y="541.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">D.MY</text>
+<text x="1116.5" y="419.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="1050.2" y="426.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="1116.5" y="485.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">5</text>
+<text x="1116.5" y="541.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">M.DY</text>
+<text x="1263.1" y="419.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="1196.8" y="426.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="1263.1" y="485.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">6</text>
+<text x="1263.1" y="541.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">x̄w</text>
+<text x="1409.6999999999998" y="419.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="1343.3999999999999" y="426.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="1409.6999999999998" y="485.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">×</text>
+<text x="1409.6999999999998" y="541.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">x²</text>
+<text x="90.3" y="576.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">P/R</text>
+<rect x="24.0" y="583.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="90.3" y="641.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">R/S</text>
+<text x="90.3" y="697.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">PSE</text>
+<text x="236.89999999999998" y="576.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">CLEAR Σ</text>
+<rect x="170.6" y="583.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="236.89999999999998" y="641.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">SST</text>
+<text x="236.89999999999998" y="697.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">BST</text>
+<text x="383.5" y="576.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">CLEAR PRGM</text>
+<rect x="317.2" y="583.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="383.5" y="641.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">R↓</text>
+<text x="383.5" y="697.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">GTO</text>
+<text x="530.0999999999999" y="576.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">CLEAR FIN</text>
+<rect x="463.79999999999995" y="583.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="530.0999999999999" y="641.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">x↔y</text>
+<text x="530.0999999999999" y="697.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">x≤y</text>
+<text x="676.6999999999999" y="576.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">CLEAR REG</text>
+<rect x="610.4" y="583.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="676.6999999999999" y="641.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">CLx</text>
+<text x="676.6999999999999" y="697.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">x=0</text>
+<text x="823.3" y="576.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">PREFIX</text>
+<rect x="757.0" y="583.0" width="132.6" height="279.0" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="823.3" y="716.92" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="21">ENTER</text>
+<text x="823.3" y="854.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">=</text>
+<text x="969.8999999999999" y="576.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="903.5999999999999" y="583.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="969.8999999999999" y="641.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">1</text>
+<text x="969.8999999999999" y="697.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">x̂,r</text>
+<text x="1116.5" y="576.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="1050.2" y="583.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="1116.5" y="641.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">2</text>
+<text x="1116.5" y="697.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">ŷ,r</text>
+<text x="1263.1" y="576.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="1196.8" y="583.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="1263.1" y="641.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">3</text>
+<text x="1263.1" y="697.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">n!</text>
+<text x="1409.6999999999998" y="576.0" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="1343.3999999999999" y="583.0" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="1409.6999999999998" y="641.8" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">−</text>
+<text x="1409.6999999999998" y="697.5" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">←</text>
+<text x="90.3" y="732.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13">OFF</text>
+<rect x="24.0" y="739.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="90.3" y="798.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">ON</text>
+<text x="90.3" y="854.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16"></text>
+<text x="236.89999999999998" y="732.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="170.6" y="739.5" width="132.6" height="122.5" rx="7" fill="#CF8A2B" stroke="#101112" stroke-width="3"/>
+<text x="236.89999999999998" y="798.3" fill="#1B1C1E" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">f</text>
+<text x="236.89999999999998" y="854.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16"></text>
+<text x="383.5" y="732.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="317.2" y="739.5" width="132.6" height="122.5" rx="7" fill="#288AA7" stroke="#101112" stroke-width="3"/>
+<text x="383.5" y="798.3" fill="#1B1C1E" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">g</text>
+<text x="383.5" y="854.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16"></text>
+<text x="530.0999999999999" y="732.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="463.79999999999995" y="739.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="530.0999999999999" y="798.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">STO</text>
+<text x="530.0999999999999" y="854.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">(</text>
+<text x="676.6999999999999" y="732.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="610.4" y="739.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="676.6999999999999" y="798.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">RCL</text>
+<text x="676.6999999999999" y="854.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">)</text>
+<text x="969.8999999999999" y="732.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="903.5999999999999" y="739.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="969.8999999999999" y="798.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">0</text>
+<text x="969.8999999999999" y="854.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">x̄</text>
+<text x="1116.5" y="732.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="1050.2" y="739.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="1116.5" y="798.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">.</text>
+<text x="1116.5" y="854.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">s</text>
+<text x="1263.1" y="732.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="1196.8" y="739.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="1263.1" y="798.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">Σ+</text>
+<text x="1263.1" y="854.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">Σ−</text>
+<text x="1409.6999999999998" y="732.5" fill="#D9A353" text-anchor="middle" font-family="Arial" font-size="13"></text>
+<rect x="1343.3999999999999" y="739.5" width="132.6" height="122.5" rx="7" fill="#252628" stroke="#101112" stroke-width="3"/>
+<text x="1409.6999999999998" y="798.3" fill="#F3F2EE" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="26">+</text>
+<text x="1409.6999999999998" y="854.0" fill="#69B8C8" text-anchor="middle" font-family="Arial" font-size="16">LSTx</text>
+<text x="24" y="888" fill="#A8ADB2" font-family="Arial" font-size="14">Original diagram | 39 keys | Engine unchanged on resize | Backspace: one char / Delete: CLx</text></svg>

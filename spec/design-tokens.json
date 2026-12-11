@@ -1,0 +1,75 @@
+{
+  "kind": "design-specification",
+  "colors": {
+    "page": "#17191B",
+    "housing": "#1B1C1E",
+    "silverLight": "#D9DADB",
+    "silverDark": "#AEB1B4",
+    "keyPanel": "#292A2C",
+    "keyTop": "#252628",
+    "keyEdge": "#101112",
+    "primary": "#F3F2EE",
+    "fLegend": "#D9A353",
+    "gLegend": "#69B8C8",
+    "fKey": "#CF8A2B",
+    "gKey": "#288AA7",
+    "lcd": "#B8C1B1",
+    "lcdActive": "#182017",
+    "focus": "#96C9FF"
+  },
+  "sizing": {
+    "breakpointCssPx": 720,
+    "shortLandscapeOverride": {
+      "minimumWidthCssPx": 600,
+      "heightLessThanCssPx": 560
+    },
+    "wideColumns": 10,
+    "wideRows": 4,
+    "compactColumns": 5,
+    "compactRows": 8,
+    "forceAspectRatio": false,
+    "referenceClientWidth": 1200,
+    "referenceClientHeight": 720,
+    "desktopInitialWidth": 1200,
+    "desktopInitialHeight": 720,
+    "minimumSupportedWidth": 320,
+    "minimumSupportedHeight": 480,
+    "preferredTouchTargetCssPx": 44,
+    "smallestPhoneExceptionCssPx": 40
+  },
+  "testedViewportsRequired": [
+    [
+      320,
+      568
+    ],
+    [
+      360,
+      640
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      640,
+      480
+    ],
+    [
+      768,
+      600
+    ],
+    [
+      1024,
+      600
+    ],
+    [
+      1366,
+      768
+    ],
+    [
+      1920,
+      1080
+    ]
+  ],
+  "mustPreserveStateOnResize": true
+}

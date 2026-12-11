@@ -1,0 +1,29 @@
+{
+  "builtAt": "2026-11-28T05:22:51.516Z",
+  "webSource": "C:\\Local Repositories\\HP_12C_Platinium_calculator - web version",
+  "sourceContentHash": "d5b0cadda3395356a2976e0cc5596c820f376ada0cb5b6f38cc55a2bb9c54fb8",
+  "parity": {
+    "ok": true,
+    "mismatches": [],
+    "assertion": "renderer assets byte-identical to web dist; only file://-required index.html rewrite applied"
+  },
+  "files": {
+    "assets/index-CI5FoYMf.js": {
+      "sha256": "67191539fb8fe2bb7a7cf620bf966c2fd1e376d23451813e88c275084a64b4ac",
+      "bytes": 110768
+    },
+    "assets/index-PgrCggGC.css": {
+      "sha256": "67da8f51ccd5121a4826ae74b70b9b2bff4daf72e36e5d7d86c3030d0976120a",
+      "bytes": 6441
+    },
+    "favicon.svg": {
+      "sha256": "a9faeda76b96f950219671426ff78fe691ca4f7bad586ccab9b137988ebaff58",
+      "bytes": 529
+    },
+    "index.html": {
+      "sha256": "e2b23aac7ded8fd7a812e39ff835213d085e080df4bc79792b4405f3c706d707",
+      "bytes": 691,
+      "patchedForFileProtocol": true
+    }
+  }
+}
